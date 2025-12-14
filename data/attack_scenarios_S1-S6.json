@@ -1,0 +1,55 @@
+{
+  "S1": {
+    "description": "Baseline noise traffic with sporadic failed logins",
+    "intensity_lambda": 0.1,
+    "affected_processes": [
+      "BP1",
+      "BP2"
+    ],
+    "notes": "Reference scenario without targeted attacks"
+  },
+  "S2": {
+    "description": "Brute-force authentication attempts on BP1",
+    "intensity_lambda": 0.7,
+    "affected_processes": [
+      "BP1"
+    ],
+    "notes": "Increased LOGIN_FAIL events"
+  },
+  "S3": {
+    "description": "Horizontal lateral movement between terminals",
+    "intensity_lambda": 0.5,
+    "affected_processes": [
+      "BP1",
+      "BP2",
+      "BP3"
+    ],
+    "notes": "Suspicious NET_CONN and FILE_ACCESS patterns"
+  },
+  "S4": {
+    "description": "Targeted exfiltration from BP2 storage",
+    "intensity_lambda": 0.3,
+    "affected_processes": [
+      "BP2"
+    ],
+    "notes": "FILE_ACCESS with high severity and rare destinations"
+  },
+  "S5": {
+    "description": "Coordinated DoS on BP3 services",
+    "intensity_lambda": 0.9,
+    "affected_processes": [
+      "BP3"
+    ],
+    "notes": "Spike in NET_CONN and service errors"
+  },
+  "S6": {
+    "description": "Multi-stage advanced attack combining S2+S4+S5",
+    "intensity_lambda": 1.2,
+    "affected_processes": [
+      "BP1",
+      "BP2",
+      "BP3"
+    ],
+    "notes": "Complex mixed pattern; used for stress-testing Q"
+  }
+}

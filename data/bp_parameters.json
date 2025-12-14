@@ -1,0 +1,20 @@
+{
+  "BP1": {
+    "name": "Customer order processing",
+    "criticality": 0.85,
+    "recovery_time_obj_hours": 2,
+    "max_tolerable_downtime_hours": 4
+  },
+  "BP2": {
+    "name": "Financial reporting and billing",
+    "criticality": 0.95,
+    "recovery_time_obj_hours": 1,
+    "max_tolerable_downtime_hours": 2
+  },
+  "BP3": {
+    "name": "Operational logistics and inventory",
+    "criticality": 0.8,
+    "recovery_time_obj_hours": 4,
+    "max_tolerable_downtime_hours": 8
+  }
+}
